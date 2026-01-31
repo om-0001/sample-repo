@@ -1,0 +1,127 @@
+body{
+    background-color: rgb(3, 3, 52);
+}
+h1{
+    color: aliceblue;
+}
+.container{
+    display: flex;
+
+}
+.container2{
+    display :flex;
+    ;
+}
+.box b{
+    display: block;
+  color: aliceblue;
+  font-size: 20px;
+  margin: 15px 20px 8px;
+  cursor: pointer;
+
+}
+.box  p{
+    color: rgba(240, 248, 255, 0.225);
+    filter:blur(0.6px);
+    margin: 15px 20px 8px;
+    cursor: pointer;
+}
+.box{
+border: 2px solid;
+width: 720px;
+height: 180px;
+border-radius: 20px;
+border-color: rgb(98, 100, 110);
+background-color: rgb(24, 24, 72);
+
+}
+.air{
+    border: 2px solid;
+width: 300px;
+height: 150px;
+border-radius: 20px;
+border-color: rgb(98, 100, 110);
+background-color: rgb(24, 24, 72);
+ margin: 0 10px 8px;
+}
+.water{
+    border: 2px solid;
+width: 340px;
+height: 150px;
+border-radius: 20px;
+border-color: rgb(98, 100, 110);
+background-color: rgb(24, 24, 72);
+}
+.air b{
+    display: block;
+  color: aliceblue;
+  font-size: 20px;
+  margin: 15px 20px 8px;
+
+}
+.air p{
+    color: rgba(240, 248, 255, 0.225);
+    filter:blur(0.6px);
+    margin: 15px 20px 8px;
+}
+.water b{
+      display: block;
+  color: aliceblue;
+  font-size: 20px;
+  margin: 15px 20px 8px;
+
+}
+.water p{
+     color: rgba(240, 248, 255, 0.225);
+    filter:blur(0.6px);
+    margin: 15px 20px 8px;
+     
+}
+.power{
+      border: 2px solid;
+width: 320px;
+height: 150px;
+border-radius: 20px;
+border-color: rgb(98, 100, 110);
+background-color: rgb(24, 24, 72);
+margin: 0 20px 15px;
+}
+.power b{
+      display: block;
+  color: aliceblue;
+  font-size: 20px;
+  margin: 15px 20px 8px;
+
+}
+.power p{
+      color: rgba(240, 248, 255, 0.225);
+    filter:blur(0.6px);
+    margin: 15px 20px 8px;
+}
+.city{
+    border: 2px solid;
+width: 300px;
+height: 150px;
+border-radius: 20px;
+border-color: rgb(98, 100, 110);
+background-color: rgb(24, 24, 72);
+ margin: 0 10px 8px;
+}
+.city b{
+     display: block;
+  color: aliceblue;
+  font-size: 20px;
+  margin: 15px 20px 8px;
+}
+.city pre{
+     color: rgba(240, 248, 255, 0.225);
+    filter:blur(0.6px);
+    margin: 15px 20px 8px;
+
+}
+.l.last{
+    background-color: rgb(77, 77, 206);
+    height: 200px;
+    margin-top: 20px;
+    border-radius: 20px;
+}
